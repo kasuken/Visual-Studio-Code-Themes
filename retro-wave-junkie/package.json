@@ -1,13 +1,13 @@
 {
     "name": "retro-wave-junkie",
     "displayName": "Retro Wave Junkie",
-    "description": "A Visual Studio Code theme inspired by Retro Wave music",
-    "version": "1.1.0",
+    "description": "A synthwave-inspired dark theme with neon accents, complete modern VS Code workbench colors and semantic highlighting.",
+    "version": "2.0.0",
     "publisher": "emanuelebartolesi",
     "author": {
 		"name": "Emanuele Bartolesi"
 	},
-	"license": "SEE LICENSE IN LICENSE.txt",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/kasuken/visual-studio-code-themes/issues",
 		"email": "bartolesiemanuele@hotmail.com"
@@ -18,13 +18,14 @@
     },
     "icon": "images/icon.png",
 	"galleryBanner": {
-		"color": "#C80000",
+		"color": "#191b2a",
 		"theme": "dark"
 	},
-	"homepage": "https://github.com/kasuken/visual-studio-code-themes/blob/master/README.md",
+	"homepage": "https://github.com/kasuken/Visual-Studio-Code-Themes/tree/master/retro-wave-junkie",
     "engines": {
-        "vscode": "^1.30.0"
+        "vscode": "^1.85.0"
     },
+    "keywords": ["theme", "dark", "synthwave", "retro"],
     "categories": [
         "Themes"
     ],

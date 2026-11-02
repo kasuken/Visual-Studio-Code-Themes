@@ -1,0 +1,14 @@
+{
+  "name": "visual-studio-code-themes-maintenance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-themes.mjs",
+    "test": "node --test",
+    "check": "node scripts/build-themes.mjs --check",
+    "update-reference": "node scripts/update-reference.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

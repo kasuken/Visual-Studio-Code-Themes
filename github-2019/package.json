@@ -1,13 +1,13 @@
 {
     "name": "github-2019",
-    "displayName": "GitHub 2019",
-    "description": "Visual Studio Code theme inspired by GitHub, because everyone loves its colors.",
-    "version": "1.1.0",
+    "displayName": "GitHub 2026",
+    "description": "A light theme inspired by GitHub's current Primer colors, with complete modern VS Code workbench and semantic highlighting support.",
+    "version": "2.0.0",
     "publisher": "emanuelebartolesi",
     "author": {
 		"name": "Emanuele Bartolesi"
 	},
-	"license": "SEE LICENSE IN LICENSE.txt",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/kasuken/visual-studio-code-themes/issues",
 		"email": "bartolesiemanuele@hotmail.com"
@@ -21,18 +21,20 @@
 		"color": "#FFFFFF",
 		"theme": "light"
 	},
-	"homepage": "https://github.com/kasuken/visual-studio-code-themes/blob/master/README.md",
+	"homepage": "https://github.com/kasuken/Visual-Studio-Code-Themes/tree/master/github-2019",
     "engines": {
-        "vscode": "^1.30.0"
+        "vscode": "^1.85.0"
     },
+    "keywords": ["theme", "light", "github", "primer"],
     "categories": [
         "Themes"
     ],
     "contributes": {
         "themes": [{
-            "label": "GitHub 2019",
+            "id": "GitHub 2019",
+            "label": "GitHub 2026",
             "uiTheme": "vs",
-            "path": "./themes/GitHub 2019-color-theme.json"
+            "path": "./themes/GitHub 2026-color-theme.json"
         }]
     }
 }

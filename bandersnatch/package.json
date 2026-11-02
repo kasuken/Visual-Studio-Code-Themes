@@ -1,13 +1,13 @@
 {
     "name": "bandersnatch",
     "displayName": "Bandersnatch",
-    "description": "Theme for Visual Studio Code inspired by Netflix serie Bandersnatch",
-    "version": "1.2.0",
+    "description": "A warm dark theme inspired by Black Mirror: Bandersnatch, with complete modern VS Code workbench and semantic highlighting support.",
+    "version": "2.0.0",
     "publisher": "emanuelebartolesi",
     "author": {
         "name": "Emanuele Bartolesi"
     },
-	"license": "SEE LICENSE IN LICENSE.txt",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/kasuken/visual-studio-code-themes/issues",
 		"email": "bartolesiemanuele@hotmail.com"
@@ -18,13 +18,14 @@
     },
     "icon": "images/icon.png",
 	"galleryBanner": {
-		"color": "#FFFFFF",
-		"theme": "light"
+		"color": "#2b2926",
+		"theme": "dark"
 	},
-	"homepage": "https://github.com/kasuken/visual-studio-code-themes/blob/master/README.md",
+	"homepage": "https://github.com/kasuken/Visual-Studio-Code-Themes/tree/master/bandersnatch",
     "engines": {
-        "vscode": "^1.30.0"
+        "vscode": "^1.85.0"
     },
+    "keywords": ["theme", "dark", "bandersnatch"],
     "categories": [
         "Themes"
     ],
