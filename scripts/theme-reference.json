@@ -1,8 +1,12 @@
 {
   "source": "https://code.visualstudio.com/api/references/theme-color.md",
-  "checked": "2026-11-02",
-  "vscode": "1.144.1",
-  "vscodeCommit": "261c84cb1eddf11235f9e2c921425e9663fbe556",
+  "builtInSources": [
+    "https://raw.githubusercontent.com/microsoft/vscode/661626d0e72f97806550790a98fb87116c9db825/extensions/theme-defaults/themes/2026-light.json",
+    "https://raw.githubusercontent.com/microsoft/vscode/661626d0e72f97806550790a98fb87116c9db825/extensions/theme-defaults/themes/2026-dark.json"
+  ],
+  "checked": "2026-11-27",
+  "vscode": "1.148.0",
+  "vscodeCommit": "661626d0e72f97806550790a98fb87116c9db825",
   "transparent": [
     "sideBar.dropBackground",
     "editor.inactiveSelectionBackground",
@@ -1127,6 +1131,20 @@
       "agentSessionSelectedUnfocusedBadge.border",
       "agentStatusIndicator.background",
       "aiCustomizationManagement.sashBorder"
+    ],
+    "Built-in 2026 themes": [
+      "chat.inputWorkingBorderColor1",
+      "confetti.color1",
+      "confetti.color2",
+      "confetti.color3",
+      "confetti.color4",
+      "confetti.color5",
+      "confetti.color6",
+      "editorGroupHeader.connectedTabsBackground",
+      "editorSuggestWidget.focusOutline",
+      "quickInputList.focusHighlightForeground",
+      "statusBar.inactiveBackground",
+      "tab.divider"
     ]
   }
 }

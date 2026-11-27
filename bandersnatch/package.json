@@ -2,7 +2,7 @@
     "name": "bandersnatch",
     "displayName": "Bandersnatch",
     "description": "A warm dark theme inspired by Black Mirror: Bandersnatch, with complete modern VS Code workbench and semantic highlighting support.",
-    "version": "2.0.0",
+    "version": "2.2.0",
     "publisher": "emanuelebartolesi",
     "author": {
         "name": "Emanuele Bartolesi"

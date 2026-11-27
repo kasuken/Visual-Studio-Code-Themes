@@ -43,6 +43,7 @@ for (const theme of themes) {
     assert.equal(manifest.publisher, 'emanuelebartolesi');
     assert.equal(manifest.name, theme.directory);
     assert.equal(manifest.displayName, theme.name);
+    assert.equal(manifest.version, '2.2.0');
     assert.equal(contribution.label, theme.name);
     assert.equal(contribution.id ?? contribution.label, theme.settingsId);
     assert.equal(contribution.uiTheme, theme.type === 'light' ? 'vs' : 'vs-dark');
@@ -53,6 +54,9 @@ for (const theme of themes) {
     assert.equal((await read(`${theme.directory}/LICENSE.txt`)).trim(), (await read('LICENSE')).trim());
     const preview = await readFile(new URL(`${theme.directory}/images/preview.png`, root));
     assert.deepEqual([...preview.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+    const icon = await readFile(new URL(`${theme.directory}/images/icon.png`, root));
+    assert.deepEqual([...icon.subarray(0, 8)], [137, 80, 78, 71, 13, 10, 26, 10]);
+    assert.deepEqual([icon.readUInt32BE(16), icon.readUInt32BE(20)], [256, 256]);
   });
 
   test(`${theme.name}: checked-in theme is generated and self-contained`, async () => {
@@ -135,11 +139,13 @@ for (const theme of themes) {
       ['list.activeSelectionForeground', 'list.activeSelectionBackground'],
       ['editorSuggestWidget.selectedForeground', 'editorSuggestWidget.selectedBackground'],
       ['quickInputList.focusForeground', 'quickInputList.focusBackground'],
+      ['quickInputList.focusHighlightForeground', 'quickInputList.focusBackground'],
       ['menu.selectionForeground', 'menu.selectionBackground'],
       ['badge.foreground', 'badge.background'],
       ['activityErrorBadge.foreground', 'activityErrorBadge.background'],
       ['activityWarningBadge.foreground', 'activityWarningBadge.background'],
       ['statusBar.foreground', 'statusBar.background'],
+      ['statusBar.foreground', 'statusBar.inactiveBackground'],
       ['statusBar.debuggingForeground', 'statusBar.debuggingBackground'],
       ['statusBarItem.errorForeground', 'statusBarItem.errorBackground'],
       ['statusBarItem.warningForeground', 'statusBarItem.warningBackground'],
@@ -150,10 +156,33 @@ for (const theme of themes) {
       ['terminal.foreground', 'terminal.background'],
       ['agentsNewSessionButton.foreground', 'agentsNewSessionButton.background'],
       ['agentsChatInput.placeholderForeground', 'agentsChatInput.background'],
+      ['tab.inactiveForeground', 'editorGroupHeader.connectedTabsBackground'],
+      ['modernEditorTab.activeForeground', 'editor.background'],
+      ['modernActivityBarItem.activeForeground', 'modernActivityBarItem.activeBackground'],
     ];
     for (const [foregroundId, backgroundId] of pairs) {
       const ratio = contrast(colors[foregroundId], colors[backgroundId]);
       assert.ok(ratio >= 4.5, `${foregroundId} on ${backgroundId} = ${ratio.toFixed(2)}:1, needs 4.5:1`);
+    }
+  });
+
+  test(`${theme.name}: modern tabs connect to the editor and keyboard focus stays visible`, () => {
+    const colors = buildTheme(theme).colors;
+    const strip = colors['editorGroupHeader.connectedTabsBackground'];
+    const canvas = colors['editor.background'];
+    assert.equal(colors['modernEditorTab.activeBackground'], canvas);
+    assert.equal(composite(colors['modernEditorTab.inactiveBackground'], strip), strip);
+    assert.notEqual(strip, canvas, 'The tab strip must be distinct from the document well');
+    assert.notEqual(colors['tab.divider'], strip, 'The divider must be visible against the strip');
+    assert.notEqual(colors['modernTab.activeBackground'], colors['modernTab.hoverBackground']);
+    for (const [foregroundId, backgroundId] of [
+      ['modernSash.gripForeground', 'modernUI.shellBackground'],
+      ['editorSuggestWidget.focusOutline', 'editorSuggestWidget.selectedBackground'],
+      ['editorSuggestWidget.focusOutline', 'editorSuggestWidget.background'],
+      ['chat.inputWorkingBorderColor1', 'agentsChatInput.background'],
+    ]) {
+      const ratio = contrast(colors[foregroundId], colors[backgroundId]);
+      assert.ok(ratio >= 3, `${foregroundId} on ${backgroundId} = ${ratio.toFixed(2)}:1, needs 3:1`);
     }
   });
 

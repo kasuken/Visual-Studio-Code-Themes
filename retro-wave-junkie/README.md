@@ -6,13 +6,20 @@ to the entire workbench without glow effects or custom CSS.
 
 ![Retro Wave Junkie in VS Code](https://raw.githubusercontent.com/kasuken/Visual-Studio-Code-Themes/master/retro-wave-junkie/images/preview.png)
 
-## What's new in 2.0
+## What's new in 2.2
 
-The refresh includes 965 workbench colors based on the official
-[VS Code color reference](https://code.visualstudio.com/api/references/theme-color),
-checked against **VS Code 1.144.1** on **November 2, 2026**.
+The Marketplace icon is now a sharp, text-free synthwave sunset that reads
+clearly at small sizes.
 
-The palette now covers navigation, tabs, menus, inputs, Settings, notifications,
+## What's new in 2.1
+
+The theme defines 977 workbench colors from the
+[VS Code color reference](https://code.visualstudio.com/api/references/theme-color)
+and the built-in themes in **VS Code 1.148.0**. This update adds connected tab
+dividers, inactive status bar styling, and clearer keyboard focus in suggestions
+and Quick Open.
+
+The palette covers navigation, tabs, menus, inputs, Settings, notifications,
 Git and merge diffs, debugging, testing and coverage, notebooks, terminal ANSI
 colors, chat, inline edits, agent sessions, and modern UI surfaces.
 Previously dark comments and keywords have been brightened for readability.

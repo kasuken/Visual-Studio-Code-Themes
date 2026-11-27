@@ -6,13 +6,20 @@ and orange types preserve the original theme's character across the whole editor
 
 ![Bandersnatch in VS Code](https://raw.githubusercontent.com/kasuken/Visual-Studio-Code-Themes/master/bandersnatch/images/preview.png)
 
-## What's new in 2.0
+## What's new in 2.2
 
-The refresh includes 965 workbench colors based on the official
-[VS Code color reference](https://code.visualstudio.com/api/references/theme-color),
-checked against **VS Code 1.144.1** on **November 2, 2026**.
+The Marketplace icon now shows a lime branching-story symbol against Bandersnatch's
+warm charcoal palette.
 
-The palette now covers navigation, tabs, menus, inputs, Settings, notifications,
+## What's new in 2.1
+
+The theme defines 977 workbench colors from the
+[VS Code color reference](https://code.visualstudio.com/api/references/theme-color)
+and the built-in themes in **VS Code 1.148.0**. This update adds connected tab
+dividers, inactive status bar styling, and clearer keyboard focus in suggestions
+and Quick Open.
+
+The palette covers navigation, tabs, menus, inputs, Settings, notifications,
 Git and merge diffs, debugging, testing and coverage, notebooks, terminal ANSI
 colors, chat, inline edits, agent sessions, and modern UI surfaces.
 Comments are more readable, and TextMate syntax and semantic highlighting use

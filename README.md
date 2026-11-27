@@ -8,14 +8,22 @@ Three themes by Emanuele Bartolesi, refreshed for the modern VS Code workbench.
 | [Bandersnatch](bandersnatch/README.md) | Warm charcoal, lime and teal | [Marketplace](https://marketplace.visualstudio.com/items?itemName=emanuelebartolesi.bandersnatch) |
 | [Retro Wave Junkie](retro-wave-junkie/README.md) | Midnight blue, neon pink and cyan | [Marketplace](https://marketplace.visualstudio.com/items?itemName=emanuelebartolesi.retro-wave-junkie) |
 
-## What's new in 2.0
+## What's new in 2.2
 
-All three themes now define 965 workbench colors, covering every section of the
+The three themes have new, original, palette-matched Marketplace logos. Each uses
+one clear, small-scale graphic: a Primer-colored git graph, a lime branching
+storyline, and a minimal synthwave sunset.
+
+## What's new in 2.1
+
+All three themes now define 977 workbench colors, covering every section of the
 [VS Code color reference](https://code.visualstudio.com/api/references/theme-color)
-checked against VS Code **1.144.1** on **November 2, 2026**. This includes the editor,
-tabs, Explorer, Activity Bar, menus, inputs, notifications, Settings, Git and diffs,
-merge conflicts, debugging, testing and coverage, notebooks, terminal ANSI colors,
-chat, inline edits, agent sessions, and modern UI surfaces.
+plus colors used by the built-in 2026 themes in
+[VS Code 1.148.0](https://code.visualstudio.com/updates/v1_148). The update brings
+the themes' palettes to connected tabs and tab dividers, inactive status bars,
+keyboard focus in suggestions and Quick Open, and active chat requests. Active
+editor tabs blend into the document, while the modern resize grips stay visible
+without competing with the code.
 
 TextMate syntax colors and semantic highlighting are included in each theme.
 Translucent selections and decorations preserve underlying syntax and diagnostics.
@@ -91,8 +99,8 @@ JSON files. The tests check reference coverage, translucency, contrast,
 extension identities, and generated-file consistency.
 
 `npm run update-reference` refreshes the color-ID snapshot from the official
-documentation and records the latest stable VS Code version. Review new IDs and
-assign their roles before building; unmapped IDs fail the build.
+documentation and both built-in 2026 themes at the latest stable VS Code commit.
+Review new IDs and assign their roles before building; unmapped IDs fail the build.
 
 The GitHub palette was checked against
 [Primer primitives at commit 47736486](https://github.com/primer/primitives/tree/47736486bf67b2a14ba1ada61fa0f57af29bb875).

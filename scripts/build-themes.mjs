@@ -28,7 +28,7 @@ export function workbenchColors(theme) {
     editorGutter.background editorOverviewRuler.background minimap.background
     editorStickyScroll.background editorStickyScrollGutter.background
     tab.activeBackground tab.unfocusedActiveBackground tab.selectedBackground
-    modernTab.activeBackground modernEditorTab.activeBackground
+    modernEditorTab.activeBackground statusBar.inactiveBackground
     modernEditorTab.activeActionBackground modernEditorTab.selectedActionBackground
     notebook.cellEditorBackground notebook.outputContainerBackgroundColor
     inlineEdit.originalBackground inlineEdit.modifiedBackground
@@ -41,8 +41,9 @@ export function workbenchColors(theme) {
     activityBar.background activityBarTop.background sideBar.background
     sideBarTitle.background sideBarSectionHeader.background
     sideBarStickyScroll.background editorGroupHeader.tabsBackground
+    editorGroupHeader.connectedTabsBackground
     editorGroupHeader.noTabsBackground tab.inactiveBackground
-    tab.unfocusedInactiveBackground modernEditorTab.inactiveBackground
+    tab.unfocusedInactiveBackground
     titleBar.activeBackground titleBar.inactiveBackground
     panel.background panelSectionHeader.background panelStickyScroll.background
     statusBar.background statusBar.noFolderBackground
@@ -75,7 +76,9 @@ export function workbenchColors(theme) {
     panelTitle.activeBorder tab.activeBorderTop tab.selectedBorderTop
     tab.dragAndDropBorder terminal.tab.activeBorder
     pickerGroup.foreground list.highlightForeground list.focusHighlightForeground
+    quickInputList.focusHighlightForeground chat.inputWorkingBorderColor1
     editorSuggestWidget.highlightForeground editorSuggestWidget.focusHighlightForeground
+    editorSuggestWidget.focusOutline
     editorHoverWidget.highlightForeground textLink.foreground textLink.activeForeground
     notificationLink.foreground editorLink.activeForeground
     editorCursor.foreground terminalCursor.foreground
@@ -111,7 +114,7 @@ export function workbenchColors(theme) {
     quickInputList.focusBackground menu.selectionBackground menubar.selectionBackground
     inputOption.activeBackground radio.activeBackground
     activityBar.activeBackground activityBarTop.activeBackground
-    modernActivityBarItem.activeBackground actionBar.toggledBackground
+    modernTab.activeBackground modernActivityBarItem.activeBackground actionBar.toggledBackground
     peekViewResult.selectionBackground settings.focusedRowBackground
     chat.slashCommandBackground chat.avatarBackground
     statusBarItem.remoteBackground statusBarItem.remoteHoverBackground
@@ -142,7 +145,7 @@ export function workbenchColors(theme) {
   `);
   set(p.border, `
     textSeparator.foreground tree.indentGuidesStroke tree.inactiveIndentGuidesStroke
-    menu.separatorBackground chat.checkpointSeparator notebook.cellToolbarSeparator
+    menu.separatorBackground chat.checkpointSeparator notebook.cellToolbarSeparator tab.divider
     chart.axis chart.guide charts.lines editorRuler.foreground
     editorWhitespace.foreground
     diffEditor.diagonalFill
@@ -150,8 +153,9 @@ export function workbenchColors(theme) {
   set('#00000000', `
     editor.lineHighlightBorder editorGhostText.background editorGhostText.border
     editorUnnecessaryCode.border diffEditor.insertedTextBorder diffEditor.removedTextBorder
-    scrollbar.background
+    scrollbar.background modernEditorTab.inactiveBackground
   `);
+  set(alpha(p.foreground, '8c'), 'modernSash.gripForeground');
   set('#000000c0', 'editorUnnecessaryCode.opacity minimap.foregroundOpacity');
   set(p.selection, `
     selection.background editor.selectionBackground editor.inactiveSelectionBackground
@@ -260,6 +264,8 @@ export function workbenchColors(theme) {
     notebookScrollbarSlider.activeBackground
   `);
   const spectrum = [p.accent, p.purple, p.warning, p.cyan, p.pink, p.success];
+  [p.error, p.orange, p.warning, p.success, p.accent, p.purple].forEach((color, index) =>
+    set(color, `confetti.color${index + 1}`));
   for (let index = 1; index <= 6; index++) {
     set(p.guide, `editorIndentGuide.background${index}`);
     set(p.guideActive, `editorIndentGuide.activeBackground${index}`);

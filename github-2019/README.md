@@ -9,8 +9,13 @@ current code-highlighting colors keep the workbench familiar and readable.
 
 ## Updated for modern VS Code
 
-Version **2.0.0** includes 965 workbench colors based on the official VS Code
-color reference, checked against **VS Code 1.144.1** on **November 2, 2026**.
+Version **2.2.0** introduces a new, original Primer-colored git graph icon in
+place of the old mascot-and-editor graphic.
+
+Version **2.1.0** defines 977 workbench colors from the official VS Code color
+reference and the built-in themes in **VS Code 1.148.0**. This update adds
+connected tab dividers, inactive status bar styling, and clearer keyboard focus
+in suggestions and Quick Open.
 The palette covers navigation, tabs, menus, inputs, Settings, notifications,
 Git and merge diffs, debugging, testing and coverage, notebooks, terminals,
 chat, inline edits, agent sessions, and modern UI surfaces.

@@ -2,7 +2,7 @@
     "name": "github-2019",
     "displayName": "GitHub 2026",
     "description": "A light theme inspired by GitHub's current Primer colors, with complete modern VS Code workbench and semantic highlighting support.",
-    "version": "2.0.0",
+    "version": "2.2.0",
     "publisher": "emanuelebartolesi",
     "author": {
 		"name": "Emanuele Bartolesi"
